@@ -144,8 +144,7 @@ flowchart LR
 
 <br><br>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=razzaq-99&bg_color=0D1117&color=00E5FF&line=7C4DFF&point=00E5FF&area=true&area_color=7C4DFF&hide_border=true" alt="Contribution Activity Graph" />
-
+<img width="95%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=razzaq-99&bg_color=0D1117&color=00E5FF&line=7C4DFF&point=00E5FF&area=true&area_color=7C4DFF&hide_border=true" alt="Contribution Activity Graph" />
 </div>
 
 <br>
