@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Upload the generated banner image to assets/banner.jpg in your repo -->
-<img src="./assets/banner.jpg" alt="Abdul Razzaq — Full-Stack AI Engineer" width="100%" />
+<!-- <img src="./assets/banner.jpg" alt="Abdul Razzaq — Full-Stack AI Engineer" width="100%" /> -->
 
 # Abdul Razzaq
 
