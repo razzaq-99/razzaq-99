@@ -1,33 +1,33 @@
-&lt;div align=&quot;center&quot;&gt;
+<div align="center">
 
-&lt;!-- 3D Hero Banner (upload the generated banner image as ./assets/banner.jpg in your repo) --&gt;
-&lt;img src=&quot;./assets/banner.jpg&quot; alt=&quot;Abdul Razzaq — Full-Stack AI Engineer&quot; width=&quot;100%&quot; /&gt;
+<!-- Upload the generated banner image to assets/banner.jpg in your repo -->
+<img src="./assets/banner.jpg" alt="Abdul Razzaq — Full-Stack AI Engineer" width="100%" />
 
 # Abdul Razzaq
 
-&lt;a href=&quot;https://git.io/typing-svg&quot;&gt;
-  &lt;img src=&quot;https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=21&amp;duration=3000&amp;pause=1000&amp;color=00E5FF&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Full-Stack+AI+Engineer;Building+Autonomous+AI+Agents+%26+RAG+Systems;n8n+Workflow+%26+Process+Automation;Python+%7C+FastAPI+%7C+React+%7C+Azure+%7C+Microsoft+Foundry&quot; alt=&quot;Typing SVG&quot; /&gt;
-&lt;/a&gt;
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=700&lines=Full-Stack+AI+Engineer;Building+Autonomous+AI+Agents+%26+RAG+Systems;n8n+Workflow+%26+Process+Automation;Python+%7C+FastAPI+%7C+React+%7C+Azure+%7C+Microsoft+Foundry" alt="Typing SVG" />
+</a>
 
-&lt;p&gt;
-  &lt;a href=&quot;https://www.linkedin.com/in/abdulrazzaq039/&quot;&gt;
-    &lt;img src=&quot;https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white&quot; alt=&quot;LinkedIn&quot; /&gt;
-  &lt;/a&gt;
-  &lt;a href=&quot;mailto:abdul.razzaq39390@gmail.com&quot;&gt;
-    &lt;img src=&quot;https://img.shields.io/badge/Email-7C4DFF?style=for-the-badge&amp;logo=gmail&amp;logoColor=white&quot; alt=&quot;Email&quot; /&gt;
-  &lt;/a&gt;
-  &lt;img src=&quot;https://komarev.com/ghpvc/?username=razzaq-99&amp;label=PROFILE+VIEWS&amp;color=00E5FF&amp;style=for-the-badge&quot; alt=&quot;Profile Views&quot; /&gt;
-&lt;/p&gt;
+<p>
+  <a href="https://www.linkedin.com/in/abdulrazzaq039/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:abdul.razzaq39390@gmail.com">
+    <img src="https://img.shields.io/badge/Email-7C4DFF?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=razzaq-99&label=PROFILE+VIEWS&color=00E5FF&style=for-the-badge" alt="Profile Views" />
+</p>
 
-&lt;/div&gt;
+</div>
 
-&lt;img src=&quot;https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif&quot; width=&quot;100%&quot;&gt;
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 
 ## About Me
 
-&lt;table&gt;
-&lt;tr&gt;
-&lt;td width=&quot;55%&quot; valign=&quot;top&quot;&gt;
+<table>
+<tr>
+<td width="55%" valign="top">
 
 I'm a **Full-Stack AI Engineer** focused on shipping production-ready **AI Agents**, **workflow automations**, and **end-to-end LLM applications**—from backend APIs and vector/SQL pipelines to clean web interfaces.
 
@@ -36,8 +36,8 @@ I'm a **Full-Stack AI Engineer** focused on shipping production-ready **AI Agent
 - **Core Focus:** AI Agents · Automation · RAG Systems · Full-Stack AI
 - **Currently Leveling Up:** Advanced LangGraph · Agentic AI · Playwright · SQA & Software Testing
 
-&lt;/td&gt;
-&lt;td width=&quot;45%&quot; valign=&quot;top&quot;&gt;
+</td>
+<td width="45%" valign="top">
 
 ```yaml
 engineer: Abdul Razzaq
@@ -52,9 +52,9 @@ stack: Python · FastAPI · React · SQL
 status: Building intelligent systems
 ```
 
-&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/table&gt;
+</td>
+</tr>
+</table>
 
 <br>
 
@@ -102,59 +102,58 @@ flowchart LR
 
 ## Tech Stack
 
-&lt;div align=&quot;center&quot;&gt;
+<div align="center">
 
-&lt;img src=&quot;https://skillicons.dev/icons?i=python,fastapi,react,js,nodejs,html,css,postgres,mysql,supabase,sqlite,azure,docker,git,postman,vscode&amp;perline=8&quot; alt=&quot;Tech Stack Icons&quot; /&gt;
+<img src="https://skillicons.dev/icons?i=python,fastapi,react,js,nodejs,html,css,postgres,mysql,supabase,sqlite,azure,docker,git,postman,vscode&perline=8" alt="Tech Stack Icons" />
 
 <br><br>
 
-&lt;!-- Specialized AI, Cloud &amp; Automation Badges --&gt;
-&lt;img src=&quot;https://img.shields.io/badge/Microsoft_Foundry-0078D4?style=for-the-badge&amp;logo=microsoftazure&amp;logoColor=white&quot; /&gt;
-&lt;img src=&quot;https://img.shields.io/badge/LangGraph-0D1117?style=for-the-badge&amp;logo=langchain&amp;logoColor=00E5FF&quot; /&gt;
-&lt;img src=&quot;https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&amp;logo=langchain&amp;logoColor=white&quot; /&gt;
-&lt;img src=&quot;https://img.shields.io/badge/n8n_Automation-EA4B71?style=for-the-badge&amp;logo=n8n&amp;logoColor=white&quot; /&gt;
-&lt;img src=&quot;https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&amp;logo=streamlit&amp;logoColor=white&quot; /&gt;
-&lt;img src=&quot;https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&amp;logo=playwright&amp;logoColor=white&quot; /&gt;
+<img src="https://img.shields.io/badge/Microsoft_Foundry-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
+<img src="https://img.shields.io/badge/LangGraph-0D1117?style=for-the-badge&logo=langchain&logoColor=00E5FF" />
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+<img src="https://img.shields.io/badge/n8n_Automation-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+<img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" />
 
-&lt;/div&gt;
+</div>
 
 <br>
 
 ## 3D Contribution Skyline
 
-&lt;div align=&quot;center&quot;&gt;
+<div align="center">
 
-&lt;!-- Auto-generated daily by .github/workflows/profile-3d.yml --&gt;
-&lt;img src=&quot;./profile-3d-contrib/profile-night-view.svg&quot; alt=&quot;3D GitHub Contribution Graph&quot; width=&quot;95%&quot; /&gt;
+<!-- Auto-generated daily by .github/workflows/profile-3d.yml -->
+<img src="./profile-3d-contrib/profile-night-view.svg" alt="3D GitHub Contribution Graph" width="95%" />
 
-&lt;/div&gt;
+</div>
 
 <br>
 
 ## Analytics & Activity
 
-&lt;div align=&quot;center&quot;&gt;
+<div align="center">
 
-&lt;img height=&quot;170&quot; src=&quot;https://github-readme-stats.vercel.app/api?username=razzaq-99&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=00E5FF&amp;icon_color=7C4DFF&amp;text_color=C9D1D9&quot; alt=&quot;GitHub Stats&quot; /&gt;
-&amp;nbsp;
-&lt;img height=&quot;170&quot; src=&quot;https://github-readme-streak-stats.herokuapp.com/?user=razzaq-99&amp;hide_border=true&amp;background=0D1117&amp;ring=00E5FF&amp;fire=7C4DFF&amp;currStreakLabel=00E5FF&amp;sideLabels=C9D1D9&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;dates=8B949E&quot; alt=&quot;GitHub Streak&quot; /&gt;
-
-<br><br>
-
-&lt;img height=&quot;165&quot; src=&quot;https://github-readme-stats.vercel.app/api/top-langs/?username=razzaq-99&amp;layout=compact&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=00E5FF&amp;text_color=C9D1D9&quot; alt=&quot;Top Languages&quot; /&gt;
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=razzaq-99&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=7C4DFF&text_color=C9D1D9" alt="GitHub Stats" />
+&nbsp;
+<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=razzaq-99&hide_border=true&background=0D1117&ring=00E5FF&fire=7C4DFF&currStreakLabel=00E5FF&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="GitHub Streak" />
 
 <br><br>
 
-&lt;img width=&quot;95%&quot; src=&quot;https://github-readme-activity-graph.vercel.app/graph?username=razzaq-99&amp;bg_color=0D1117&amp;color=00E5FF&amp;line=7C4DFF&amp;point=00E5FF&amp;area=true&amp;area_color=7C4DFF&amp;hide_border=true&quot; alt=&quot;Contribution Activity Graph&quot; /&gt;
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=razzaq-99&layout=compact&hide_border=true&bg_color=0D1117&title_color=00E5FF&text_color=C9D1D9" alt="Top Languages" />
 
-&lt;/div&gt;
+<br><br>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=razzaq-99&bg_color=0D1117&color=00E5FF&line=7C4DFF&point=00E5FF&area=true&area_color=7C4DFF&hide_border=true" alt="Contribution Activity Graph" />
+
+</div>
 
 <br>
 
-&lt;div align=&quot;center&quot;&gt;
+<div align="center">
 
 > *"Turning ideas into intelligent products through AI."*
 
-&lt;img src=&quot;https://capsule-render.vercel.app/api?type=waving&amp;color=0:7C4DFF,100:00E5FF&amp;height=95&amp;section=footer&quot; width=&quot;100%&quot; /&gt;
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C4DFF,100:00E5FF&height=95&section=footer" width="100%" />
 
-&lt;/div&gt;
+</div>
