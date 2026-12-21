@@ -29,9 +29,9 @@
 <tr>
 <td width="55%" valign="top">
 
-I'm a **Full-Stack AI Engineer** focused on shipping production-ready **AI Agents**, **workflow automations**, and **end-to-end LLM applications**—from backend APIs and vector/SQL pipelines to clean web interfaces.
+I'm a **Full-Stack AI Engineer** focused on shipping production-ready **AI Agents**, **workflow automations**, and **end-to-end LLM applications** from backend APIs and vector/SQL pipelines to clean web interfaces.
 
-- **Current Role:** AI Engineer @ **Calon AI Solutions**
+- **Current Role:** AI Engineer @ **Xloop Digital**
 - **Previous Experience:** AI/ML Intern @ **ITSOLERA PVT LIMITED**
 - **Core Focus:** AI Agents · Automation · RAG Systems · Full-Stack AI
 - **Currently Leveling Up:** Advanced LangGraph · Agentic AI · Playwright · SQA & Software Testing
